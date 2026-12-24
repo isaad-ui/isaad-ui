@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 82" width="700" height="82" role="img" aria-label="Languages across my public repositories: Python 34.1%, JavaScript 24.6%, CSS 15.7%, TypeScript 12.0%, HTML 5.5%, Java 3.9%">
-<rect x="2.0" y="0" width="232.4" height="8" rx="4" fill="#3F7F6E" fill-opacity="1.0"/>
-<rect x="237.4" y="0" width="167.5" height="8" rx="4" fill="#3F7F6E" fill-opacity="0.86"/>
-<rect x="408.0" y="0" width="107.2" height="8" rx="4" fill="#3F7F6E" fill-opacity="0.72"/>
-<rect x="518.1" y="0" width="81.8" height="8" rx="4" fill="#3F7F6E" fill-opacity="0.58"/>
-<rect x="602.9" y="0" width="37.7" height="8" rx="4" fill="#3F7F6E" fill-opacity="0.44"/>
-<rect x="643.6" y="0" width="26.2" height="8" rx="4" fill="#3F7F6E" fill-opacity="0.3"/>
-<circle cx="7" cy="35" r="4.5" fill="#3F7F6E" fill-opacity="1.0"/><text x="20" y="40" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" fill="#1F2A27">Python <tspan fill="#5F6B66">34.1%</tspan></text>
-<circle cx="239" cy="35" r="4.5" fill="#3F7F6E" fill-opacity="0.86"/><text x="252" y="40" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" fill="#1F2A27">JavaScript <tspan fill="#5F6B66">24.6%</tspan></text>
-<circle cx="471" cy="35" r="4.5" fill="#3F7F6E" fill-opacity="0.72"/><text x="484" y="40" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" fill="#1F2A27">CSS <tspan fill="#5F6B66">15.7%</tspan></text>
-<circle cx="7" cy="65" r="4.5" fill="#3F7F6E" fill-opacity="0.58"/><text x="20" y="70" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" fill="#1F2A27">TypeScript <tspan fill="#5F6B66">12.0%</tspan></text>
-<circle cx="239" cy="65" r="4.5" fill="#3F7F6E" fill-opacity="0.44"/><text x="252" y="70" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" fill="#1F2A27">HTML <tspan fill="#5F6B66">5.5%</tspan></text>
-<circle cx="471" cy="65" r="4.5" fill="#3F7F6E" fill-opacity="0.3"/><text x="484" y="70" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" fill="#1F2A27">Java <tspan fill="#5F6B66">3.9%</tspan></text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 82" width="700" height="82" role="img" aria-label="Languages across my public repositories: Python 33.2%, JavaScript 24.0%, CSS 15.4%, TypeScript 14.3%, HTML 5.4%, Java 3.7%">
+<rect x="2.0" y="0" width="225.9" height="8" rx="4" fill="#3F7F6E" fill-opacity="1.0"/>
+<rect x="230.9" y="0" width="163.4" height="8" rx="4" fill="#3F7F6E" fill-opacity="0.86"/>
+<rect x="397.2" y="0" width="104.7" height="8" rx="4" fill="#3F7F6E" fill-opacity="0.72"/>
+<rect x="504.9" y="0" width="97.5" height="8" rx="4" fill="#3F7F6E" fill-opacity="0.58"/>
+<rect x="605.5" y="0" width="36.7" height="8" rx="4" fill="#3F7F6E" fill-opacity="0.44"/>
+<rect x="645.1" y="0" width="25.5" height="8" rx="4" fill="#3F7F6E" fill-opacity="0.3"/>
+<circle cx="7" cy="35" r="4.5" fill="#3F7F6E" fill-opacity="1.0"/><text x="20" y="40" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" fill="#1F2A27">Python <tspan fill="#5F6B66">33.2%</tspan></text>
+<circle cx="239" cy="35" r="4.5" fill="#3F7F6E" fill-opacity="0.86"/><text x="252" y="40" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" fill="#1F2A27">JavaScript <tspan fill="#5F6B66">24.0%</tspan></text>
+<circle cx="471" cy="35" r="4.5" fill="#3F7F6E" fill-opacity="0.72"/><text x="484" y="40" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" fill="#1F2A27">CSS <tspan fill="#5F6B66">15.4%</tspan></text>
+<circle cx="7" cy="65" r="4.5" fill="#3F7F6E" fill-opacity="0.58"/><text x="20" y="70" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" fill="#1F2A27">TypeScript <tspan fill="#5F6B66">14.3%</tspan></text>
+<circle cx="239" cy="65" r="4.5" fill="#3F7F6E" fill-opacity="0.44"/><text x="252" y="70" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" fill="#1F2A27">HTML <tspan fill="#5F6B66">5.4%</tspan></text>
+<circle cx="471" cy="65" r="4.5" fill="#3F7F6E" fill-opacity="0.3"/><text x="484" y="70" font-family="'Segoe UI',system-ui,-apple-system,Helvetica,Arial,sans-serif" font-size="16" fill="#1F2A27">Java <tspan fill="#5F6B66">3.7%</tspan></text>
 </svg>
