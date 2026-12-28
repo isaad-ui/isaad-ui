@@ -36,6 +36,13 @@ Checks whether a website is up and reports its HTTP status code, response time a
 **Built with:** Python, FastAPI, React, pytest, GitHub Actions<br>
 [Live demo](https://website-uptime-monitor.netlify.app) · [Source code](https://github.com/isaad-ui/website-uptime-monitor)
 
+### [Merchant Metrics](https://github.com/isaad-ui/merchant-metrics)
+
+A dashboard that answers questions about a store's orders, such as best sellers, returns, net sales and repeat customers. Ask in plain English and an AI model picks the right metric, while the code does the calculations.
+
+**Built with:** TypeScript, Next.js, React, Tailwind CSS, AI SDK<br>
+[Live demo](https://merchant-metrics-rho.vercel.app) · [Source code](https://github.com/isaad-ui/merchant-metrics)
+
 ### [DevPilot AI](https://github.com/isaad-ui/devpilot-ai)
 
 An AI-powered developer assistant. Paste code and choose to have it explained, debugged or reviewed, with the answer streamed in as it is written.
