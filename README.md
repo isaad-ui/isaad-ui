@@ -43,6 +43,13 @@ An AI-powered developer assistant. Paste code and choose to have it explained, d
 **Built with:** JavaScript, React, Vite, Node.js, Express, Anthropic API<br>
 [Source code](https://github.com/isaad-ui/devpilot-ai)
 
+### More projects
+
+- [EchoTTS](https://github.com/isaad-ui/echotts): an English text-to-speech engine written from scratch in PyTorch (in progress, models not trained yet)
+- [Portfolio website](https://github.com/isaad-ui/issaaka_sa-ad_Timbilla-portfolio): my personal site, built with React and TypeScript
+- [Iris flower classification](https://github.com/isaad-ui/CodeAlpha_Iris_Flower_Classification): a scikit-learn decision tree from my CodeAlpha data science internship
+- [MyJavaJourney](https://github.com/isaad-ui/MyJavaJourney): my Java, OOP and data structures practice
+
 More of my work is on my [repositories page](https://github.com/isaad-ui?tab=repositories).
 
 ## GitHub stats
