@@ -6,7 +6,6 @@ I'm based in Accra. I like Python and backend engineering, and I learn best by b
 
 - 🎓 BSc Computer Science, graduating in 2028
 - 🌱 Currently learning: software engineering
-- 🎯 Working towards: AI engineering
 - 💼 Open to internships and collaborating on small projects
 
 <p>
