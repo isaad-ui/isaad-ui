@@ -8,17 +8,54 @@ I'm a BSc Computer Science student at the University of Ghana, based in Accra, c
 - 💼 Open to: internships and collaborating on small projects
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/issaka-sa-ad-timbilla/)
 
+<a href="https://www.linkedin.com/in/issaka-sa-ad-timbilla/"><img src="./assets/icons/linkedin-dark.svg" width="40" height="40" alt="LinkedIn" title="LinkedIn"></a>
+
 ## Tech stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=flat&logo=css&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+**Languages**
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/python-dark.svg"><img src="./assets/icons/python-light.svg" width="48" height="48" alt="Python" title="Python"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/java-dark.svg"><img src="./assets/icons/java-light.svg" width="48" height="48" alt="Java" title="Java"></picture>
+  <img src="./assets/icons/js-dark.svg" width="48" height="48" alt="JavaScript" title="JavaScript">
+  <img src="./assets/icons/ts-dark.svg" width="48" height="48" alt="TypeScript" title="TypeScript">
+  <img src="./assets/icons/html-dark.svg" width="48" height="48" alt="HTML" title="HTML">
+  <img src="./assets/icons/css-dark.svg" width="48" height="48" alt="CSS" title="CSS">
+</p>
+
+**Frontend**
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/react-dark.svg"><img src="./assets/icons/react-light.svg" width="48" height="48" alt="React" title="React"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/nextjs-dark.svg"><img src="./assets/icons/nextjs-light.svg" width="48" height="48" alt="Next.js" title="Next.js"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/tailwind-dark.svg"><img src="./assets/icons/tailwind-light.svg" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/vite-dark.svg"><img src="./assets/icons/vite-light.svg" width="48" height="48" alt="Vite" title="Vite"></picture>
+</p>
+
+**Backend and database**
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/nodejs-dark.svg"><img src="./assets/icons/nodejs-light.svg" width="48" height="48" alt="Node.js" title="Node.js"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/express-dark.svg"><img src="./assets/icons/express-light.svg" width="48" height="48" alt="Express" title="Express"></picture>
+  <img src="./assets/icons/fastapi-dark.svg" width="48" height="48" alt="FastAPI" title="FastAPI">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/mysql-dark.svg"><img src="./assets/icons/mysql-light.svg" width="48" height="48" alt="MySQL" title="MySQL"></picture>
+</p>
+
+**Machine learning**
+
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/pytorch-dark.svg"><img src="./assets/icons/pytorch-light.svg" width="48" height="48" alt="PyTorch" title="PyTorch"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/sklearn-dark.svg"><img src="./assets/icons/sklearn-light.svg" width="48" height="48" alt="scikit-learn" title="scikit-learn"></picture>
+</p>
+
+**Tools**
+
+<p>
+  <img src="./assets/icons/git-dark.svg" width="48" height="48" alt="Git" title="Git">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/github-dark.svg"><img src="./assets/icons/github-light.svg" width="48" height="48" alt="GitHub" title="GitHub"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/githubactions-dark.svg"><img src="./assets/icons/githubactions-light.svg" width="48" height="48" alt="GitHub Actions" title="GitHub Actions"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/vscode-dark.svg"><img src="./assets/icons/vscode-light.svg" width="48" height="48" alt="VS Code" title="VS Code"></picture>
+</p>
 
 ## Featured projects
 
