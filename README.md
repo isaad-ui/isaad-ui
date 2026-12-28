@@ -113,8 +113,12 @@ I'm based in Accra. I like Python and backend engineering, and I learn best by b
 ## GitHub stats
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/stats-dark.svg">
+  <img src="./assets/profile/stats-light.svg" width="49%" alt="My GitHub grade and stats">
+</picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=isaad-ui&theme=github-dark-blue&hide_border=true&disable_animations=true">
-  <img src="https://streak-stats.demolab.com?user=isaad-ui&theme=default&hide_border=true&disable_animations=true" alt="GitHub contribution streak">
+  <img src="https://streak-stats.demolab.com?user=isaad-ui&theme=default&hide_border=true&disable_animations=true" width="49%" alt="GitHub contribution streak">
 </picture>
 
 **Languages across my public repositories**
