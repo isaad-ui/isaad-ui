@@ -36,6 +36,13 @@ Checks whether a website is up and reports its HTTP status code, response time a
 **Built with:** Python, FastAPI, React, pytest, GitHub Actions<br>
 [Live demo](https://website-uptime-monitor.netlify.app) · [Source code](https://github.com/isaad-ui/website-uptime-monitor)
 
+### [DevPilot AI](https://github.com/isaad-ui/devpilot-ai)
+
+An AI-powered developer assistant. Paste code and choose to have it explained, debugged or reviewed, with the answer streamed in as it is written.
+
+**Built with:** JavaScript, React, Vite, Node.js, Express, Anthropic API<br>
+[Source code](https://github.com/isaad-ui/devpilot-ai)
+
 More of my work is on my [repositories page](https://github.com/isaad-ui?tab=repositories).
 
 ## GitHub stats
