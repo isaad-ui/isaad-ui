@@ -3,7 +3,7 @@
 I'm a BSc Computer Science student at the University of Ghana, based in Accra, currently learning software engineering. I'm interested in Python development and backend engineering, and I learn best by building practical software that I can run, test and improve.
 
 - 🎓 Expected graduation: 2028
-- 🌱 Currently learning: software engineering, backend development with Python, MySQL, data structures and algorithms, and machine learning basics
+- 🌱 Currently learning: software engineering
 - 🎯 Working towards: AI engineering
 - 💼 Open to: internships and collaborating on small projects
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/issaka-sa-ad-timbilla/)
